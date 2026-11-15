@@ -14,6 +14,18 @@
  function save(push=true){history[push?'pushState':'replaceState']({...state,view,zoneOpen,documentURL},'',documentURL?withContext(documentURL):address());}
  function withContext(href){const url=new URL(href,location.origin);for(const[k,v]of Object.entries(state))url.searchParams.set(k,v);url.searchParams.set('topic',zoneOpen?'1':'0');url.searchParams.set('skipIntro','1');return url.pathname+url.search+url.hash;}
  let contactReturn=null;
+ let contactService=0;
+ function renderContact(){
+  if(!app.classList.contains('sp-contact-open'))return;
+  const copy=data.contactServices.locales[state.lang]||data.contactServices.locales.en;
+  document.querySelector('.sp-title h1').textContent=copy.title;
+  document.querySelector('.sp-title p').textContent=copy.intro;
+  let list=document.querySelector('.sp-contact-services'),detail=document.querySelector('.sp-contact-detail');
+  if(!list){list=document.createElement('aside');list.className='sp-contact-services';detail=document.createElement('aside');detail.className='sp-contact-detail';document.querySelector('.sp-main').append(list,detail);}
+  list.replaceChildren();const heading=document.createElement('h2');heading.textContent=copy.heading;list.append(heading);
+  copy.items.forEach(([title],i)=>{const button=document.createElement('button');button.type='button';button.dataset.contactService=i;button.setAttribute('aria-pressed',String(i===contactService));const icon=document.createElement('i');icon.dataset.lucide=data.contactServices.services[i].icon;icon.setAttribute('aria-hidden','true');const label=document.createElement('span');label.textContent=title;button.append(icon,label);list.append(button);});
+  detail.replaceChildren();const title=document.createElement('h2'),body=document.createElement('p'),action=document.createElement('button');title.textContent=copy.items[contactService][0];body.textContent=copy.items[contactService][1];action.textContent=copy.action;action.dataset.contactEnquire='';detail.append(title,body,action);icons();
+ }
  let languageRequest=null;
  function cancelLanguage(){
   if(!languageRequest)return;
@@ -133,8 +145,8 @@
    reader.querySelector('.sp-loaded').append(...main.childNodes);reader.scrollTop=position*Math.max(0,reader.scrollHeight-reader.clientHeight);icons();
    if(contact){
     if(!contactReturn)contactReturn=document.activeElement;
-    app.classList.add('sp-contact-open');reader.setAttribute('role','dialog');reader.setAttribute('aria-modal','true');reader.setAttribute('aria-label',{de:'Kontakt aufnehmen',en:'Contact Smart World Education',hi:'Smart World Education से संपर्क करें'}[state.lang]||translated('Contact Smart World Education'));
-    for(const selector of ['.sp-header','.sp-left','.sp-scene','.sp-bottom','.sp-title']){const el=document.querySelector(selector);if(el&&!el.contains(reader)&&!el.inert){el.inert=true;el.setAttribute('data-contact-inert','');}}
+    app.classList.add('sp-contact-open');renderContact();
+    if(!contactValues)reader.querySelector('select[name=type]').value=data.contactServices.services[contactService].type;
     if(contactValues)for(const [key,value]of Object.entries(contactValues)){if(languageRebuild&&key==='lang')continue;const field=reader.querySelector('form')?.elements.namedItem(key);if(field)field.value=value;}
     reader.querySelector('[data-sp-story]').focus({preventScroll:true});
    }
@@ -143,10 +155,11 @@
  document.addEventListener('keydown',e=>{
   if(!app.classList.contains('sp-contact-open'))return;
   if(e.key==='Escape'){e.preventDefault();reader.querySelector('[data-sp-story]').click();return;}
-  if(e.key==='Tab'){const items=[...reader.querySelectorAll('button,a[href],input,select,textarea')].filter(el=>!el.disabled&&el.getClientRects().length),first=items[0],last=items.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}}
  });
  document.addEventListener('click',e=>{
   const el=e.target.closest('a,button');if(!el||el.closest('#introOverlay'))return;
+  if(el.matches('[data-contact-service]')){contactService=Number(el.dataset.contactService);const field=reader.querySelector('select[name=type]');if(field)field.value=data.contactServices.services[contactService].type;renderContact();document.querySelector(`[data-contact-service="${contactService}"]`).focus({preventScroll:true});return;}
+  if(el.matches('[data-contact-enquire]')){reader.querySelector('input[name=name]')?.focus();return;}
   if(el.matches('[data-sp-pathway],[data-sp-zone],[data-sp-chapter],[data-sp-assessment],[data-sp-knowledge]'))cancelLanguage();
   if(el.matches('[data-mission-replay]')){e.preventDefault();const film=reader.querySelector('#sp-mission-video');if(film){film.scrollIntoView({block:'center'});film.focus({preventScroll:true});film.play().catch(()=>{});}return;}
   if(el.matches('[data-sp-pathway]')){e.preventDefault();pathway=Number(el.dataset.spPathway);pathwayPanel();icons();if(mobile.matches)drawer('information');reader.querySelector('[data-sp-pathway-choice]')?.scrollIntoView({block:'start'});return;}

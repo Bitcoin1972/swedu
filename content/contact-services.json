@@ -1,0 +1,192 @@
+{
+  "services": [
+    {"id":"capability","type":"partnership","icon":"network"},
+    {"id":"roots","type":"bootcamp","icon":"sprout"},
+    {"id":"architecture","type":"governance","icon":"blocks"},
+    {"id":"bootcamp","type":"bootcamp","icon":"wrench"},
+    {"id":"online","type":"bootcamp","icon":"monitor"},
+    {"id":"keynote","type":"keynote","icon":"mic"}
+  ],
+  "locales": {
+    "de": {
+      "title":"Leistungen & Kontakt",
+      "intro":"Capability Programme als Ganzes. Einzelne Themen als Einstieg.",
+      "heading":"Unsere Leistungen",
+      "choose":"Thema für Ihre Anfrage",
+      "action":"Zu diesem Thema anfragen",
+      "items":[
+        ["Capability Programme","Wir verbinden Bildung, Technologie, institutionelle Entwicklung und Governance zu einem zusammenhängenden Capability Programm. Im Mittelpunkt stehen Menschen und Organisationen, die Wissen vor Ort anwenden und eigenständig weiterentwickeln können."],
+        ["Roots2AI · Mensch & Bildung","Mit Roots2AI verbinden wir KI-Verständnis mit menschlicher Handlungsfähigkeit im Familien- und Bildungsalltag. Einzelne Themen für Eltern, Lehrkräfte und Lernende schaffen einen Zugang zum größeren Capability Programm."],
+        ["Systemarchitektur & Advisory","Wir betrachten Menschen, Prozesse, Technologie und Verantwortung gemeinsam. Mit der technischen Perspektive von SWEX.AI helfen wir, Zusammenhänge zu verstehen und tragfähige Entscheidungen für vernetzte Systeme vorzubereiten."],
+        ["Bootcamps & Fachthemen","Kompakte Workshops und Bootcamps vertiefen ausgewählte Themen wie KI, Cybersecurity oder Blockchain. Praktische Aufgaben verbinden Verständnis und Anwendung, online oder vor Ort, passend zur Zielgruppe."],
+        ["AIcademy & Online-Programme","AIcademy4you bietet einen digitalen Einstieg in KI und eigenständiges Lernen. Ergänzende Online-Programme ermöglichen die gemeinsame Vertiefung einzelner Themen; Anmeldung und Lernen bleiben auf den jeweiligen Plattformen."],
+        ["Keynotes & Dialog","Vorträge verbinden technologische Veränderungen mit ihren Folgen für Menschen, Wirtschaft und Institutionen. Sie eröffnen verständliche Gespräche über KI, Governance und Capability Development und können den Einstieg in eine Zusammenarbeit bilden."]
+      ]
+    },
+    "en": {
+      "title":"Services & Contact","intro":"Complete Capability Programmes. Individual topics as a starting point.","heading":"Our services","choose":"Topic for your enquiry","action":"Enquire about this topic",
+      "items":[
+        ["Capability Programmes","We connect education, technology, institutional development and governance within a coherent Capability Programme. The focus is on people and organisations able to apply knowledge locally and develop it independently."],
+        ["Roots2AI · People & Education","With Roots2AI, we connect understanding AI with human agency in everyday family life and education. Individual topics for parents, educators and learners provide an entry into the wider Capability Programme."],
+        ["Systems Architecture & Advisory","We consider people, processes, technology and responsibility together. With the technical perspective of SWEX.AI, we help clarify relationships and prepare sound decisions about interconnected systems."],
+        ["Bootcamps & Specialist Topics","Focused workshops and bootcamps develop selected topics such as AI, cybersecurity or blockchain. Practical tasks connect understanding and application, online or on site, according to the audience's needs."],
+        ["AIcademy & Online Programmes","AIcademy4you offers a digital entry into AI and independent learning. Complementary online programmes support shared exploration of individual topics; registration and learning remain on the respective platforms."],
+        ["Keynotes & Dialogue","Talks connect technological change with its consequences for people, business and institutions. They open accessible conversations about AI, governance and capability development and can be a starting point for collaboration."]
+      ]
+    },
+    "hi": {
+      "title":"सेवाएँ और संपर्क","intro":"समग्र क्षमता विकास कार्यक्रम। शुरुआत के लिए अलग-अलग विषय।","heading":"हमारी सेवाएँ","choose":"आपकी पूछताछ का विषय","action":"इस विषय पर संपर्क करें",
+      "items":[
+        ["क्षमता विकास कार्यक्रम","हम शिक्षा, प्रौद्योगिकी, संस्थागत विकास और गवर्नेंस को एक सुसंगत क्षमता विकास कार्यक्रम में जोड़ते हैं। केंद्र में ऐसे लोग और संगठन हैं जो स्थानीय स्तर पर ज्ञान लागू कर सकें और स्वतंत्र रूप से उसे आगे विकसित कर सकें।"],
+        ["Roots2AI · लोग और शिक्षा","Roots2AI के साथ हम एआई की समझ को पारिवारिक जीवन और शिक्षा में मानव की स्वतंत्र निर्णय और कार्यक्षमता से जोड़ते हैं। माता-पिता, शिक्षकों और शिक्षार्थियों के लिए अलग-अलग विषय व्यापक क्षमता विकास कार्यक्रम का प्रवेश बिंदु बनते हैं।"],
+        ["सिस्टम आर्किटेक्चर और परामर्श","हम लोगों, प्रक्रियाओं, प्रौद्योगिकी और जिम्मेदारी को एक साथ देखते हैं। SWEX.AI के तकनीकी दृष्टिकोण के साथ हम अंतर्संबंधों को स्पष्ट करने और जुड़े हुए सिस्टम के बारे में ठोस निर्णय तैयार करने में सहायता करते हैं।"],
+        ["बूटकैंप और विशेषज्ञ विषय","केंद्रित कार्यशालाएँ और बूटकैंप एआई, साइबर सुरक्षा या ब्लॉकचेन जैसे चुने हुए विषयों को गहराई देते हैं। प्रतिभागियों की जरूरतों के अनुसार ऑनलाइन या प्रत्यक्ष व्यावहारिक कार्य समझ और अनुप्रयोग को जोड़ते हैं।"],
+        ["AIcademy और ऑनलाइन कार्यक्रम","AIcademy4you एआई और स्वतंत्र सीखने का डिजिटल प्रवेश बिंदु है। पूरक ऑनलाइन कार्यक्रम अलग-अलग विषयों को साथ मिलकर समझने का अवसर देते हैं; पंजीकरण और अध्ययन संबंधित प्लेटफ़ॉर्म पर ही होते हैं।"],
+        ["मुख्य व्याख्यान और संवाद","व्याख्यान तकनीकी बदलाव को लोगों, व्यवसायों और संस्थानों पर उसके प्रभाव से जोड़ते हैं। वे एआई, गवर्नेंस और क्षमता विकास पर सरल संवाद खोलते हैं और सहयोग की शुरुआत बन सकते हैं।"]
+      ]
+    },
+    "fr": {
+      "title":"Services et contact","intro":"Des programmes complets de développement des capacités. Des thèmes ciblés pour commencer.","heading":"Nos services","choose":"Sujet de votre demande","action":"Nous contacter à ce sujet",
+      "items":[
+        ["Programmes de développement des capacités","Nous relions éducation, technologie, développement institutionnel et gouvernance dans un programme cohérent. L'objectif est de permettre aux personnes et aux organisations d'appliquer les connaissances localement et de les faire évoluer de manière autonome."],
+        ["Roots2AI · Personnes et éducation","Avec Roots2AI, nous associons la compréhension de l'IA au pouvoir d'agir dans la vie familiale et l'éducation. Des thèmes destinés aux parents, enseignants et apprenants ouvrent l'accès au programme global de développement des capacités."],
+        ["Architecture des systèmes et conseil","Nous considérons ensemble les personnes, les processus, la technologie et les responsabilités. Avec la perspective technique de SWEX.AI, nous aidons à comprendre les interdépendances et à préparer des décisions solides pour les systèmes interconnectés."],
+        ["Bootcamps et thèmes spécialisés","Des ateliers ciblés et des bootcamps approfondissent des sujets tels que l'IA, la cybersécurité ou la blockchain. Des activités pratiques relient compréhension et application, en ligne ou sur place, selon les besoins du public."],
+        ["AIcademy et programmes en ligne","AIcademy4you offre une première approche numérique de l'IA et de l'apprentissage autonome. Des programmes en ligne complémentaires permettent d'approfondir ensemble certains sujets ; l'inscription et l'apprentissage restent sur les plateformes respectives."],
+        ["Conférences et dialogue","Les conférences relient les transformations technologiques à leurs conséquences pour les personnes, les entreprises et les institutions. Elles ouvrent un dialogue accessible sur l'IA, la gouvernance et le développement des capacités et peuvent amorcer une collaboration."]
+      ]
+    },
+    "es": {
+      "title":"Servicios y contacto","intro":"Programas integrales de desarrollo de capacidades. Temas específicos como punto de partida.","heading":"Nuestros servicios","choose":"Tema de su consulta","action":"Consultar sobre este tema",
+      "items":[
+        ["Programas de desarrollo de capacidades","Conectamos educación, tecnología, desarrollo institucional y gobernanza en un programa coherente. El foco está en personas y organizaciones capaces de aplicar el conocimiento localmente y desarrollarlo de forma autónoma."],
+        ["Roots2AI · Personas y educación","Con Roots2AI vinculamos la comprensión de la IA con la capacidad de actuar en la vida familiar y educativa. Los temas para familias, docentes y estudiantes permiten acceder al programa integral de desarrollo de capacidades."],
+        ["Arquitectura de sistemas y asesoría","Consideramos conjuntamente personas, procesos, tecnología y responsabilidades. Con la perspectiva técnica de SWEX.AI, ayudamos a comprender las relaciones y a preparar decisiones sólidas sobre sistemas interconectados."],
+        ["Bootcamps y temas especializados","Los talleres y bootcamps profundizan en temas como IA, ciberseguridad o blockchain. Las actividades prácticas conectan comprensión y aplicación, en línea o presencialmente, según las necesidades del público."],
+        ["AIcademy y programas en línea","AIcademy4you ofrece una entrada digital a la IA y al aprendizaje autónomo. Los programas complementarios en línea permiten profundizar juntos en temas concretos; la inscripción y el aprendizaje permanecen en las plataformas correspondientes."],
+        ["Conferencias y diálogo","Las conferencias conectan el cambio tecnológico con sus consecuencias para personas, empresas e instituciones. Abren conversaciones accesibles sobre IA, gobernanza y desarrollo de capacidades y pueden iniciar una colaboración."]
+      ]
+    },
+    "ar": {
+      "title":"الخدمات والتواصل","intro":"برامج متكاملة لتنمية القدرات. وموضوعات محددة كنقطة انطلاق.","heading":"خدماتنا","choose":"موضوع استفسارك","action":"استفسر عن هذا الموضوع",
+      "items":[
+        ["برامج تنمية القدرات","نربط التعليم والتكنولوجيا والتطوير المؤسسي والحوكمة ضمن برنامج متكامل لتنمية القدرات. ينصب التركيز على أشخاص ومؤسسات يستطيعون تطبيق المعرفة محلياً وتطويرها باستقلالية."],
+        ["Roots2AI · الإنسان والتعليم","مع Roots2AI نربط فهم الذكاء الاصطناعي بقدرة الإنسان على اتخاذ القرار والتصرف في الحياة الأسرية والتعليم. وتتيح موضوعات مخصصة للآباء والمعلمين والمتعلمين مدخلاً إلى برنامج تنمية القدرات الأشمل."],
+        ["معمارية الأنظمة والاستشارات","ننظر إلى الأشخاص والعمليات والتكنولوجيا والمسؤولية بوصفها عناصر مترابطة. وبالاستفادة من المنظور التقني لـ SWEX.AI، نساعد على فهم العلاقات والاستعداد لاتخاذ قرارات سليمة بشأن الأنظمة المترابطة."],
+        ["المعسكرات التدريبية والموضوعات المتخصصة","تتناول ورش العمل والمعسكرات المركزة موضوعات مثل الذكاء الاصطناعي والأمن السيبراني والبلوك تشين. تربط المهام العملية الفهم بالتطبيق، عبر الإنترنت أو حضورياً، وفق احتياجات المشاركين."],
+        ["AIcademy والبرامج عبر الإنترنت","تتيح AIcademy4you مدخلاً رقمياً إلى الذكاء الاصطناعي والتعلم المستقل. وتدعم البرامج المكملة عبر الإنترنت التعمق المشترك في موضوعات محددة؛ ويظل التسجيل والتعلم على المنصات المعنية."],
+        ["المحاضرات الرئيسية والحوار","تربط المحاضرات التغير التكنولوجي بآثاره على الأفراد والأعمال والمؤسسات. وتفتح حواراً واضحاً حول الذكاء الاصطناعي والحوكمة وتنمية القدرات، ويمكن أن تكون بداية للتعاون."]
+      ]
+    },
+    "ja": {
+      "title":"サービス・お問い合わせ","intro":"包括的な能力開発プログラム。個別テーマからの参加も。","heading":"私たちのサービス","choose":"お問い合わせのテーマ","action":"このテーマについて相談する",
+      "items":[
+        ["能力開発プログラム","教育、技術、制度・組織の発展、ガバナンスを一貫した能力開発プログラムとして結びます。地域で知識を活用し、自立して発展させられる人と組織を中心に据えています。"],
+        ["Roots2AI · 人と教育","Roots2AIとともに、AIの理解を家庭や教育の現場で主体的に判断し行動する力につなげます。保護者、教育者、学習者向けの個別テーマが、より広い能力開発プログラムへの入口となります。"],
+        ["システムアーキテクチャとアドバイザリー","人、プロセス、技術、責任を一体として捉えます。SWEX.AIの技術的視点を生かし、相互関係の理解と、連携するシステムに関する適切な意思決定の準備を支援します。"],
+        ["ブートキャンプと専門テーマ","集中的なワークショップやブートキャンプで、AI、サイバーセキュリティ、ブロックチェーンなどを深めます。対象者のニーズに応じたオンラインまたは対面の実践課題を通じて、理解と活用を結びます。"],
+        ["AIcademyとオンラインプログラム","AIcademy4youは、AIと自立した学習へのデジタルな入口です。補完的なオンラインプログラムでは個別テーマを共に深め、登録と学習はそれぞれのプラットフォームで行います。"],
+        ["基調講演と対話","技術の変化を、人々、企業、制度・組織への影響と結びつけて伝えます。AI、ガバナンス、能力開発について分かりやすい対話を開き、協力の出発点となります。"]
+      ]
+    },
+    "zh-CN": {
+      "title":"服务与联系","intro":"完整的能力发展项目，也可从单一主题开始。","heading":"我们的服务","choose":"您的咨询主题","action":"咨询此主题",
+      "items":[
+        ["能力发展项目","我们将教育、技术、机构发展与治理融为连贯的能力发展项目。重点是帮助个人和组织在当地应用知识，并能够自主持续发展这些知识。"],
+        ["Roots2AI · 人与教育","我们与Roots2AI一起，将对人工智能的理解与家庭和教育中的自主判断及行动能力相结合。面向家长、教育者和学习者的单项主题，是进入整体能力发展项目的起点。"],
+        ["系统架构与咨询","我们综合考量人员、流程、技术与责任。结合SWEX.AI的技术视角，帮助理解相互关系，为互联系统的合理决策做好准备。"],
+        ["训练营与专项主题","专题工作坊和训练营深入探讨人工智能、网络安全或区块链等内容。根据参与者的需要，通过线上或线下实践任务，将理解与应用连接起来。"],
+        ["AIcademy与在线项目","AIcademy4you提供了解人工智能和自主学习的数字入口。配套在线项目支持共同深入探讨专项主题；注册与学习仍在各自平台进行。"],
+        ["主题演讲与对话","演讲将技术变革与其对个人、企业和机构的影响联系起来。以通俗易懂的方式展开人工智能、治理和能力发展的讨论，也可成为合作的起点。"]
+      ]
+    },
+    "ru": {
+      "title":"Услуги и контакты","intro":"Комплексные программы развития потенциала. Отдельные темы как первый шаг.","heading":"Наши услуги","choose":"Тема вашего обращения","action":"Обсудить эту тему",
+      "items":[
+        ["Программы развития потенциала","Мы объединяем образование, технологии, институциональное развитие и управление в целостную программу развития потенциала. В центре внимания люди и организации, способные применять знания на местах и самостоятельно их развивать."],
+        ["Roots2AI · Люди и образование","Вместе с Roots2AI мы связываем понимание ИИ со способностью самостоятельно действовать в семье и образовании. Отдельные темы для родителей, преподавателей и учащихся открывают путь к комплексной программе развития потенциала."],
+        ["Архитектура систем и консультации","Мы рассматриваем людей, процессы, технологии и ответственность во взаимосвязи. Техническая перспектива SWEX.AI помогает прояснять эти связи и готовить обоснованные решения для взаимосвязанных систем."],
+        ["Интенсивы и специальные темы","Практические семинары и интенсивы углубляют отдельные темы, включая ИИ, кибербезопасность и блокчейн. Задания связывают понимание с применением онлайн или очно, с учётом потребностей аудитории."],
+        ["AIcademy и онлайн-программы","AIcademy4you предлагает цифровой вход в изучение ИИ и самостоятельное обучение. Дополнительные онлайн-программы позволяют совместно углублять отдельные темы; регистрация и обучение остаются на соответствующих платформах."],
+        ["Ключевые выступления и диалог","Выступления связывают технологические изменения с их последствиями для людей, бизнеса и институтов. Они открывают понятный диалог об ИИ, управлении и развитии потенциала и могут стать началом сотрудничества."]
+      ]
+    },
+    "id": {
+      "title":"Layanan & Kontak","intro":"Program Kapabilitas menyeluruh. Topik tersendiri sebagai langkah awal.","heading":"Layanan kami","choose":"Topik pertanyaan Anda","action":"Tanyakan tentang topik ini",
+      "items":[
+        ["Program Kapabilitas","Kami menghubungkan pendidikan, teknologi, pengembangan institusi, dan tata kelola dalam Program Kapabilitas yang terpadu. Fokusnya adalah orang dan organisasi yang mampu menerapkan pengetahuan secara lokal dan mengembangkannya secara mandiri."],
+        ["Roots2AI · Manusia & Pendidikan","Bersama Roots2AI, kami menghubungkan pemahaman AI dengan kemampuan bertindak mandiri dalam keluarga dan pendidikan. Topik bagi orang tua, pendidik, dan peserta didik menjadi pintu masuk ke Program Kapabilitas yang lebih luas."],
+        ["Arsitektur Sistem & Konsultasi","Kami memandang manusia, proses, teknologi, dan tanggung jawab sebagai satu kesatuan. Dengan perspektif teknis SWEX.AI, kami membantu memperjelas hubungan dan menyiapkan keputusan yang tepat bagi sistem yang saling terhubung."],
+        ["Bootcamp & Topik Khusus","Lokakarya dan bootcamp terarah memperdalam topik seperti AI, keamanan siber, atau blockchain. Tugas praktis menghubungkan pemahaman dan penerapan, secara daring atau tatap muka, sesuai kebutuhan peserta."],
+        ["AIcademy & Program Daring","AIcademy4you menyediakan pintu masuk digital menuju AI dan pembelajaran mandiri. Program daring pelengkap mendukung pendalaman topik bersama; pendaftaran dan pembelajaran tetap berlangsung di platform masing-masing."],
+        ["Pidato Utama & Dialog","Paparan menghubungkan perubahan teknologi dengan dampaknya bagi masyarakat, bisnis, dan institusi. Paparan ini membuka percakapan yang mudah dipahami tentang AI, tata kelola, dan pengembangan kapabilitas serta dapat mengawali kerja sama."]
+      ]
+    },
+    "el": {
+      "title":"Υπηρεσίες και επικοινωνία","intro":"Ολοκληρωμένα προγράμματα ανάπτυξης ικανοτήτων. Επιμέρους θέματα ως αφετηρία.","heading":"Οι υπηρεσίες μας","choose":"Θέμα του αιτήματός σας","action":"Επικοινωνήστε για αυτό το θέμα",
+      "items":[
+        ["Προγράμματα ανάπτυξης ικανοτήτων","Συνδέουμε εκπαίδευση, τεχνολογία, θεσμική ανάπτυξη και διακυβέρνηση σε ένα συνεκτικό πρόγραμμα ανάπτυξης ικανοτήτων. Εστιάζουμε σε ανθρώπους και οργανισμούς που μπορούν να εφαρμόζουν τη γνώση τοπικά και να την εξελίσσουν αυτόνομα."],
+        ["Roots2AI · Άνθρωπος και εκπαίδευση","Με το Roots2AI συνδέουμε την κατανόηση της τεχνητής νοημοσύνης με την ανθρώπινη αυτενέργεια στην οικογένεια και την εκπαίδευση. Θέματα για γονείς, εκπαιδευτικούς και μαθητευόμενους αποτελούν είσοδο στο ευρύτερο πρόγραμμα ανάπτυξης ικανοτήτων."],
+        ["Αρχιτεκτονική συστημάτων και συμβουλευτική","Εξετάζουμε μαζί ανθρώπους, διαδικασίες, τεχνολογία και ευθύνη. Με την τεχνική οπτική του SWEX.AI, βοηθάμε στην κατανόηση των σχέσεων και στην προετοιμασία τεκμηριωμένων αποφάσεων για διασυνδεδεμένα συστήματα."],
+        ["Εντατικά εργαστήρια και ειδικά θέματα","Στοχευμένα εργαστήρια εμβαθύνουν σε θέματα όπως η τεχνητή νοημοσύνη, η κυβερνοασφάλεια και το blockchain. Πρακτικές δραστηριότητες συνδέουν κατανόηση και εφαρμογή, διαδικτυακά ή διά ζώσης, ανάλογα με τις ανάγκες του κοινού."],
+        ["AIcademy και διαδικτυακά προγράμματα","Το AIcademy4you προσφέρει ψηφιακή είσοδο στην τεχνητή νοημοσύνη και την αυτόνομη μάθηση. Συμπληρωματικά διαδικτυακά προγράμματα υποστηρίζουν κοινή εμβάθυνση σε επιμέρους θέματα· η εγγραφή και η μάθηση παραμένουν στις αντίστοιχες πλατφόρμες."],
+        ["Κεντρικές ομιλίες και διάλογος","Οι ομιλίες συνδέουν την τεχνολογική αλλαγή με τις συνέπειές της για ανθρώπους, επιχειρήσεις και θεσμούς. Ανοίγουν κατανοητές συζητήσεις για την τεχνητή νοημοσύνη, τη διακυβέρνηση και την ανάπτυξη ικανοτήτων και μπορούν να αποτελέσουν αφετηρία συνεργασίας."]
+      ]
+    },
+    "tr": {
+      "title":"Hizmetler ve İletişim","intro":"Bütüncül Yetkinlik Programları. Başlangıç noktası olarak tekil konular.","heading":"Hizmetlerimiz","choose":"Talebinizin konusu","action":"Bu konuda iletişime geçin",
+      "items":[
+        ["Yetkinlik Programları","Eğitim, teknoloji, kurumsal gelişim ve yönetişimi bütüncül bir Yetkinlik Programında birleştiriyoruz. Odağımız, bilgiyi yerelde uygulayabilen ve bağımsız olarak geliştirebilen insanlar ve kuruluşlardır."],
+        ["Roots2AI · İnsan ve Eğitim","Roots2AI ile yapay zekâyı anlamayı aile ve eğitim yaşamında bağımsız karar verme ve harekete geçme yetisiyle birleştiriyoruz. Ebeveynler, eğitimciler ve öğrenenler için tekil konular, geniş Yetkinlik Programına giriş sağlar."],
+        ["Sistem Mimarisi ve Danışmanlık","İnsanları, süreçleri, teknolojiyi ve sorumluluğu birlikte ele alıyoruz. SWEX.AI'ın teknik bakışıyla ilişkileri anlamaya ve birbirine bağlı sistemler için sağlam kararlar hazırlamaya yardımcı oluyoruz."],
+        ["Yoğun Eğitimler ve Uzmanlık Konuları","Odaklı atölyeler ve yoğun eğitimler, yapay zekâ, siber güvenlik veya blokzincir gibi konuları derinleştirir. Çevrim içi ya da yüz yüze uygulamalı çalışmalar, hedef kitlenin ihtiyaçlarına göre kavrayışı uygulamaya bağlar."],
+        ["AIcademy ve Çevrim İçi Programlar","AIcademy4you, yapay zekâya ve bağımsız öğrenmeye dijital bir giriş sunar. Tamamlayıcı çevrim içi programlar, tekil konuları birlikte derinleştirmeyi destekler; kayıt ve öğrenme ilgili platformlarda devam eder."],
+        ["Ana Konuşmalar ve Diyalog","Konuşmalar, teknolojik değişimi insanlar, işletmeler ve kurumlar üzerindeki sonuçlarıyla ilişkilendirir. Yapay zekâ, yönetişim ve yetkinlik gelişimi üzerine anlaşılır tartışmalar açar ve iş birliğinin başlangıcı olabilir."]
+      ]
+    },
+    "ur": {
+      "title":"خدمات اور رابطہ","intro":"جامع صلاحیت سازی کے پروگرام۔ آغاز کے لیے انفرادی موضوعات۔","heading":"ہماری خدمات","choose":"آپ کی درخواست کا موضوع","action":"اس موضوع پر رابطہ کریں",
+      "items":[
+        ["صلاحیت سازی کے پروگرام","ہم تعلیم، ٹیکنالوجی، ادارہ جاتی ترقی اور گورننس کو ایک مربوط صلاحیت سازی پروگرام میں جوڑتے ہیں۔ توجہ ایسے افراد اور اداروں پر ہے جو مقامی سطح پر علم استعمال کر سکیں اور اسے آزادانہ طور پر آگے بڑھا سکیں۔"],
+        ["Roots2AI · انسان اور تعلیم","Roots2AI کے ساتھ ہم مصنوعی ذہانت کی سمجھ کو خاندانی زندگی اور تعلیم میں خود فیصلہ کرنے اور عمل کرنے کی صلاحیت سے جوڑتے ہیں۔ والدین، اساتذہ اور سیکھنے والوں کے لیے الگ موضوعات وسیع تر صلاحیت سازی پروگرام کا نقطۂ آغاز ہیں۔"],
+        ["سسٹم آرکیٹیکچر اور مشاورت","ہم افراد، طریقۂ کار، ٹیکنالوجی اور ذمہ داری کو ایک ساتھ دیکھتے ہیں۔ SWEX.AI کے تکنیکی نقطۂ نظر کے ساتھ ہم باہمی تعلقات واضح کرنے اور مربوط نظاموں کے لیے ٹھوس فیصلوں کی تیاری میں مدد کرتے ہیں۔"],
+        ["بوٹ کیمپس اور خصوصی موضوعات","مرکوز ورکشاپس اور بوٹ کیمپس مصنوعی ذہانت، سائبر سکیورٹی یا بلاک چین جیسے موضوعات کی گہرائی میں جاتے ہیں۔ شرکا کی ضروریات کے مطابق آن لائن یا بالمشافہ عملی کام سمجھ اور استعمال کو جوڑتے ہیں۔"],
+        ["AIcademy اور آن لائن پروگرام","AIcademy4you مصنوعی ذہانت اور آزادانہ سیکھنے کی ڈیجیٹل شروعات فراہم کرتا ہے۔ اضافی آن لائن پروگرام مخصوص موضوعات پر مشترکہ غور کو فروغ دیتے ہیں؛ رجسٹریشن اور تعلیم متعلقہ پلیٹ فارم پر ہی ہوتی ہے۔"],
+        ["کلیدی خطابات اور مکالمہ","خطابات تکنیکی تبدیلی کو افراد، کاروبار اور اداروں پر اس کے اثرات سے جوڑتے ہیں۔ وہ مصنوعی ذہانت، گورننس اور صلاحیت سازی پر قابلِ فہم گفتگو کھولتے ہیں اور تعاون کی ابتدا بن سکتے ہیں۔"]
+      ]
+    },
+    "th": {
+      "title":"บริการและการติดต่อ","intro":"หลักสูตรพัฒนาขีดความสามารถแบบองค์รวม เริ่มต้นได้จากหัวข้อเฉพาะ","heading":"บริการของเรา","choose":"หัวข้อที่ต้องการสอบถาม","action":"สอบถามเกี่ยวกับหัวข้อนี้",
+      "items":[
+        ["หลักสูตรพัฒนาขีดความสามารถ","เราเชื่อมโยงการศึกษา เทคโนโลยี การพัฒนาสถาบัน และธรรมาภิบาลไว้ในหลักสูตรพัฒนาขีดความสามารถที่เป็นหนึ่งเดียว โดยมุ่งให้บุคคลและองค์กรนำความรู้ไปใช้ในท้องถิ่นและพัฒนาต่อยอดได้ด้วยตนเอง"],
+        ["Roots2AI · ผู้คนและการศึกษา","เราร่วมกับ Roots2AI เชื่อมความเข้าใจด้าน AI กับความสามารถในการตัดสินใจและลงมือทำในชีวิตครอบครัวและการศึกษา หัวข้อสำหรับผู้ปกครอง ครู และผู้เรียนเป็นจุดเริ่มต้นสู่หลักสูตรพัฒนาขีดความสามารถที่กว้างขึ้น"],
+        ["สถาปัตยกรรมระบบและการให้คำปรึกษา","เราพิจารณาผู้คน กระบวนการ เทคโนโลยี และความรับผิดชอบร่วมกัน ด้วยมุมมองทางเทคนิคของ SWEX.AI เราช่วยทำให้ความสัมพันธ์ชัดเจนและเตรียมการตัดสินใจที่เหมาะสมสำหรับระบบที่เชื่อมโยงกัน"],
+        ["บูตแคมป์และหัวข้อเฉพาะทาง","เวิร์กช็อปและบูตแคมป์แบบเจาะจงช่วยเพิ่มความเข้าใจในหัวข้อ เช่น AI ความมั่นคงปลอดภัยไซเบอร์ หรือบล็อกเชน กิจกรรมปฏิบัติเชื่อมความเข้าใจกับการใช้งาน ทั้งออนไลน์และในสถานที่ตามความต้องการของผู้เข้าร่วม"],
+        ["AIcademy และหลักสูตรออนไลน์","AIcademy4you เป็นจุดเริ่มต้นดิจิทัลสู่ AI และการเรียนรู้ด้วยตนเอง หลักสูตรออนไลน์เสริมสนับสนุนการเรียนรู้หัวข้อเฉพาะร่วมกัน โดยการลงทะเบียนและการเรียนยังอยู่บนแพลตฟอร์มที่เกี่ยวข้อง"],
+        ["ปาฐกถาและการสนทนา","การบรรยายเชื่อมความเปลี่ยนแปลงทางเทคโนโลยีกับผลต่อผู้คน ธุรกิจ และสถาบัน เปิดการสนทนาที่เข้าใจง่ายเกี่ยวกับ AI ธรรมาภิบาล และการพัฒนาขีดความสามารถ และอาจเป็นจุดเริ่มต้นของความร่วมมือ"]
+      ]
+    },
+    "rw": {
+      "title":"Serivisi no kutwandikira","intro":"Gahunda zuzuye zo kubaka ubushobozi. Ingingo zihariye nk'intangiriro.","heading":"Serivisi zacu","choose":"Ingingo ushaka kubazaho","action":"Tubaze kuri iyi ngingo",
+      "items":[
+        ["Gahunda zo kubaka ubushobozi","Duhuza uburezi, ikoranabuhanga, iterambere ry'inzego n'imiyoborere muri gahunda imwe yo kubaka ubushobozi. Twibanda ku bantu n'imiryango bashobora gushyira ubumenyi mu bikorwa aho batuye no kubuteza imbere ku giti cyabo."],
+        ["Roots2AI · Abantu n'uburezi","Hamwe na Roots2AI, duhuza gusobanukirwa AI n'ubushobozi bwo kwifatira ibyemezo no kugira icyo ukora mu muryango no mu burezi. Ingingo zigenewe ababyeyi, abarimu n'abiga zitanga intangiriro ya gahunda yagutse yo kubaka ubushobozi."],
+        ["Imiterere ya sisitemu n'ubujyanama","Dusesengura abantu, imikorere, ikoranabuhanga n'inshingano tubifatanije. Dukoresheje ubumenyi bwa tekiniki bwa SWEX.AI, dufasha gusobanukirwa isano yabyo no gutegura ibyemezo bifatika ku masisitemu ahujwe."],
+        ["Amahugurwa yibanda ku ngingo zihariye","Amahugurwa magufi kandi yimbitse asobanura ingingo nka AI, umutekano w'ikoranabuhanga cyangwa blockchain. Imyitozo ifatika ihuza gusobanukirwa no gushyira mu bikorwa, kuri interineti cyangwa imbonankubone, hakurikijwe ibyo abitabira bakeneye."],
+        ["AIcademy na gahunda zo kuri interineti","AIcademy4you itanga intangiriro yo kwiga AI no kwiga wigenga hifashishijwe ikoranabuhanga. Gahunda zinyongera zo kuri interineti zifasha kwigira hamwe ingingo zihariye; kwiyandikisha no kwiga bikomeza ku mbuga zibigenewe."],
+        ["Ibiganiro by'ingenzi n'ibiganiro mpaka","Ibiganiro bihuza impinduka z'ikoranabuhanga n'ingaruka zabyo ku bantu, ubucuruzi n'inzego. Bitangiza ibiganiro byumvikana kuri AI, imiyoborere no kubaka ubushobozi kandi bishobora kuba intangiriro y'ubufatanye."]
+      ]
+    },
+    "sw": {
+      "title":"Huduma na Mawasiliano","intro":"Programu kamili za kujenga uwezo. Mada maalumu kama mwanzo.","heading":"Huduma zetu","choose":"Mada ya swali lako","action":"Uliza kuhusu mada hii",
+      "items":[
+        ["Programu za Kujenga Uwezo","Tunaunganisha elimu, teknolojia, maendeleo ya taasisi na utawala katika programu thabiti ya kujenga uwezo. Tunazingatia watu na mashirika yanayoweza kutumia maarifa katika mazingira yao na kuyaendeleza kwa kujitegemea."],
+        ["Roots2AI · Watu na Elimu","Pamoja na Roots2AI, tunaunganisha uelewa wa AI na uwezo wa kuamua na kutenda katika maisha ya familia na elimu. Mada za wazazi, waelimishaji na wanafunzi hutoa mwanzo wa programu pana ya kujenga uwezo."],
+        ["Usanifu wa Mifumo na Ushauri","Tunazingatia watu, michakato, teknolojia na uwajibikaji kwa pamoja. Kwa mtazamo wa kiteknolojia wa SWEX.AI, tunasaidia kuelewa mahusiano na kuandaa maamuzi yenye msingi kuhusu mifumo iliyounganishwa."],
+        ["Kambi za Mafunzo na Mada Maalumu","Warsha na kambi maalumu za mafunzo huendeleza mada kama AI, usalama wa mtandao au blockchain. Kazi za vitendo huunganisha uelewa na matumizi, mtandaoni au ana kwa ana, kulingana na mahitaji ya washiriki."],
+        ["AIcademy na Programu za Mtandaoni","AIcademy4you hutoa mwanzo wa kidijitali wa kuelewa AI na kujifunza kwa kujitegemea. Programu za ziada za mtandaoni husaidia kujifunza mada maalumu kwa pamoja; usajili na kujifunza hubaki kwenye majukwaa husika."],
+        ["Hotuba Kuu na Majadiliano","Hotuba zinaunganisha mabadiliko ya teknolojia na athari zake kwa watu, biashara na taasisi. Zinafungua mazungumzo yanayoeleweka kuhusu AI, utawala na kujenga uwezo na zinaweza kuanzisha ushirikiano."]
+      ]
+    }
+  }
+}
