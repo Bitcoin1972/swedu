@@ -90,6 +90,7 @@
   document.querySelectorAll('[data-sp-home]').forEach(a=>{if(!a.classList.contains('sp-brand'))a.textContent=u.vision;});
   const visionLink=document.querySelector('[data-vr-link]');if(visionLink){visionLink.href=(data.visionPath||'/vision-preview')+'?lang='+state.lang;visionLink.textContent=u.vision;}
   document.querySelector('[data-sp-model]').textContent=u.model;
+  document.querySelector('[data-sp-contact]').textContent=u.contact;
   const nav=document.querySelector('.sp-header nav');nav.querySelector('[href="/programmes"]').textContent=u.all;nav.querySelector('[href="/network"]').textContent=u.ecosystem;nav.querySelector('[href="/about"]').textContent=u.about;
   document.querySelector('.sp-partner').textContent=u.partners;document.querySelector('.sp-language span').textContent=u.language;
   document.querySelectorAll('[data-sp-close]').forEach(b=>b.setAttribute('aria-label',u.close));
@@ -112,6 +113,7 @@
  async function documentView(href,push=true,position=0,languageRebuild=false){
   if(!languageRebuild)cancelLanguage();
   const contact=new URL(href,location.origin).hash==='#contact';
+  if(contact&&!contactReturn)contactReturn=document.activeElement;
   const contactValues=app.classList.contains('sp-contact-open')&&reader.querySelector('form')?Object.fromEntries(new FormData(reader.querySelector('form'))):null;
   if(!contact)closeContact();
   if(data.partners&&window.SWE_PARTNERS&&new URL(href,location.origin).pathname==='/network'){

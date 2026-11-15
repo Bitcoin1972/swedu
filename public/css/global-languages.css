@@ -23,6 +23,13 @@ html:lang(ja) h1, html:lang(ja) h2,
 html:lang(zh-CN) h1, html:lang(zh-CN) h2,
 html:lang(th) h1, html:lang(th) h2 { font-family: system-ui, sans-serif; line-height: 1.5; }
 #sp-language[aria-busy="true"] { opacity: .65; }
+.sp-contact-link { flex: 0 0 auto; display: inline-flex; align-items: center; min-height: 44px; padding: 8px 4px; color: #eed59a; }
+@media (max-width: 1350px) { .sp-header nav { display: none; } }
+@media (max-width: 650px) {
+ .sp-header .sp-brand span { display: none; }
+ .sp-header .sp-brand { flex: 0 0 auto; }
+ .sp-contact-link { font-size: 14px; margin-inline-start: auto; }
+}
 .sp-language { flex: 0 0 142px; }
 .sp-language select { width: 100%; max-width: 100%; }
 .sp-brand { min-width: 0; flex-shrink: 1; }
