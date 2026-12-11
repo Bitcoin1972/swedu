@@ -4,9 +4,14 @@ const fs = require('fs');
 const { installContact } = require('./lib/contact');
 const { installProgrammePages } = require('./lib/programme-pages');
 const { installPartnerCampus } = require('./lib/partner-campus');
+const { blockCommercialCrawlers, createPublicPageCache } = require('./lib/public-traffic');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
+
+// Apply traffic controls before any expensive public page rendering.
+app.use(blockCommercialCrawlers);
+app.use(createPublicPageCache());
 require('./lib/vision-reader').install(app);
 installProgrammePages(app);
 if (process.env.NODE_ENV === 'production') app.set('trust proxy', 1);
