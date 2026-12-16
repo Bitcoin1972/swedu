@@ -74,3 +74,27 @@
  .sp-contact-open #sp-reader .form-row{display:block}.sp-contact-open #sp-reader .contact-text h2{font-size:28px}
  .sp-contact-open .sp-mobile-panels{display:none!important}
 }
+
+/* Learning partnerships share the programme map and its reader. */
+.sp-environment[data-scene=partnership],.sp-scene-previous[data-scene=partnership]{background:center/cover no-repeat url('/images/learning-partnership.webp')}
+.spatial-shell .sp-partnership-enter{position:absolute;z-index:2;bottom:12px;right:12px;color:#f3d48a;background:#071827ed}
+.sp-scene:has(.sp-partnership-enter:not([hidden])) .sp-scene-caption{display:none}
+.sp-partnership-actions{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0}
+.sp-partnership-pins a span{overflow-wrap:anywhere}
+.sp-partnership .sp-scene-caption{font-size:20px}
+@media(max-width:900px){
+ .sp-partnership .sp-title{display:none}
+ .sp-partnership-pins a{width:82px}
+ .sp-partnership .sp-scene-caption{font-size:17px;text-align:center}
+ .sp-partnership-enter{max-width:calc(100% - 24px)}
+}
+@media(max-height:620px),(min-width:901px) and (max-width:1080px){
+ .sp-partnership-pins a span,.sp-partnership .sp-scene-caption{display:none}
+ .sp-partnership-pins a{width:44px}
+}
+.sp-partnership .sp-scene-caption{background:#061625db;border-radius:4px;padding:5px 10px;width:fit-content;max-width:calc(100% - 24px)}
+.sp-partnership-pins a[data-partnership="8"] b{border:2px solid #efd290}
+.sp-partnership-pins a[data-partnership="8"] span{display:block}
+@media(max-height:620px),(min-width:901px) and (max-width:1080px){
+ .sp-partnership-pins a[data-partnership="8"] span{position:absolute;top:100%;white-space:nowrap;font-size:11px}
+}
