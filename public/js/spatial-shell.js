@@ -26,10 +26,32 @@
  enter.dataset.partnership='1';
  enter.hidden=true;
  board.append(pins,enter);
+ const partnershipLabels={
+  en:['Partnerships','Explore a partnership'],de:['Partnerschaften','Partnerschaft anfragen'],hi:['साझेदारी','साझेदारी पर बात करें'],
+  fr:['Partenariats','Discuter d’un partenariat'],es:['Alianzas','Explorar una alianza'],ar:['الشراكات','ناقش فرص الشراكة'],
+  ja:['連携','連携について相談する'],'zh-CN':['合作','洽谈合作'],ru:['Партнёрство','Обсудить партнёрство'],
+  id:['Kemitraan','Bahas kemitraan'],el:['Συνεργασίες','Συζητήστε μια συνεργασία'],tr:['Ortaklıklar','Ortaklık için iletişime geçin'],
+  ur:['شراکت داری','شراکت داری پر بات کریں'],th:['ความร่วมมือ','พูดคุยเรื่องความร่วมมือ'],
+  rw:['Ubufatanye','Tuganire ku bufatanye'],sw:['Ushirikiano','Jadili ushirikiano']
+ };
+ const partnershipLink=document.createElement('a');
+ partnershipLink.className='sp-partnership-nav';
+ document.querySelector('.sp-contact-link').before(partnershipLink);
+ const enquire=document.createElement('a');
+ enquire.className='sp-partnership-enquire';
+ enquire.href='/#contact';
+ enquire.hidden=true;
+ reader.after(enquire);
  function partnershipScene() {
   const copy=partnership();
   const active=view==='partnership' && !!copy;
   app.classList.toggle('sp-partnership',active);
+  enquire.hidden=!active;
+  const [navLabel,actionLabel]=partnershipLabels[state.lang]||partnershipLabels.en;
+  enquire.textContent=actionLabel+(['ar','ur'].includes(state.lang)?' ←':' →');
+  partnershipLink.textContent=navLabel;
+  partnershipLink.href='/?stage=8&room=national&partnership=1&lang='+encodeURIComponent(state.lang)+'&skipIntro=1';
+  partnershipLink.setAttribute('aria-current',String(active));
   enter.hidden=!copy || view!=='story' || ![8,9].includes(state.stage);
   if(!enter.hidden)enter.textContent=copy.title+' →';
   pins.hidden=!active;
@@ -221,6 +243,19 @@
  });
  document.addEventListener('click',e=>{
   const el=e.target.closest('a,button');if(!el||el.closest('#introOverlay'))return;
+  if(el===partnershipLink || el===enquire){
+   if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+   e.preventDefault();
+   if(el===partnershipLink){
+    Object.assign(state,{stage:8,room:'national',focus:'capability',zone:0});
+    zoneOpen=false;
+    goPartnership(1,false);
+   }else{
+    contactService=Math.max(0,data.contactServices.services.findIndex(item=>item.type==='partnership'));
+    documentView('/?enquiry=partnership#contact');
+   }
+   return;
+  }
   if(el.matches('[data-partnership]')){
    if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
    e.preventDefault();goPartnership(Number(el.dataset.partnership),el!==enter);return;
@@ -247,6 +282,7 @@
   if(el.matches('[data-sp-room]')){stop();cancelDocument();state.room=el.dataset.spRoom;view='story';zoneOpen=false;render();save();return;}
   if(el.matches('[data-sp-next],[data-sp-prev]')){stop();select((state.stage+(el.hasAttribute('data-sp-prev')?-1:1)+stageCount)%stageCount);return;}
   if(el.matches('[data-sp-start]')){select(1);return;}
+  if(el.matches('[data-sp-story]') && documentURL==='/?enquiry=partnership#contact'){history.back();return;}
   if(el.matches('[data-sp-story]')){const fromDocument=view==='document';cancelDocument();view='story';if(!fromDocument)zoneOpen=false;render();save();return;}
   if(el.matches('[data-sp-drawer]')){drawer(el.dataset.spDrawer);return;}
   if(el.matches('[data-sp-close]')){drawer(null);document.querySelector('[data-sp-drawer="information"]').focus();return;}
@@ -296,7 +332,7 @@
  document.addEventListener('change',e=>{if(e.target.matches('[data-sp-pathway-choice]')){pathway=Number(e.target.value);pathwayPanel();icons();}if(e.target.matches('[data-sp-case-view]'))knowledge.querySelector('[data-sp-case-text]').textContent=data.versions[state.lang].assessment.views[Number(e.target.value)];if(e.target.matches('[data-sp-assumption]')){const i=Number(e.target.dataset.spAssumption),bits=state.scenario.split('');bits[i]=e.target.checked?'1':'0';state.scenario=bits.join('');knowledge.querySelector('[data-sp-effect]').textContent=data.versions[state.lang].knowledge.issues[i].effects[e.target.checked?0:1];labels();save(false);}});
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!knowledge.open){stop();drawer(null);}const a=e.target.closest('[data-sp-stage]');if(a&&['ArrowLeft','ArrowRight','Home','End'].includes(e.key)){e.preventDefault();stop();select(e.key==='Home'?0:e.key==='End'?stageCount-1:(Number(a.dataset.spStage)+(e.key==='ArrowLeft'?-1:1)+stageCount)%stageCount);document.querySelector('.sp-timeline [data-sp-stage="'+state.stage+'"]').focus();}});
  addEventListener('popstate',e=>{stop();cancelDocument();drawer(null);const s=e.state;if(s){for(const key of Object.keys(data.state))state[key]=s[key];station=s.station||(s.view==='partnership'&&point)||1;pathway=s.pathway||1;view=s.view||'story';zoneOpen=!!s.zoneOpen;documentURL=s.documentURL||null;}else{const q=new URLSearchParams(location.search);Object.assign(state,data.state);for(const key of ['lang','perspective','room','scenario'])if(q.has(key))state[key]=q.get(key);state.stage=Math.max(0,Math.min(stageCount-1,Number(q.get('stage'))||0));state.zone=Number(q.get('zone'))||0;view='story';zoneOpen=q.get('topic')==='1';}
-  if(!data.versions[state.lang])state.lang='en';if(!data.roomIds.includes(state.room)&&state.room!=='world')state.room=data.roomsByStage[state.stage];render();if(view==='document'&&documentURL)documentView(documentURL,false);
+  if(!data.versions[state.lang])state.lang='en';if(!data.roomIds.includes(state.room)&&state.room!=='world')state.room=data.roomsByStage[state.stage];render();if(view==='partnership'&&mobile.matches)drawer('information');if(view==='document'&&documentURL)documentView(documentURL,false);
  });
  // Preserve the existing contact endpoint and truthful mail-service response semantics.
  document.addEventListener('submit',async e=>{
